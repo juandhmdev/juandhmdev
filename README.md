@@ -107,7 +107,7 @@ Currently developing and learning at junior level across these stacks:
 ---
 
 ## 🌐 Connect with Me
-- [LinkedIn](www.linkedin.com/in/juan-jose-diaz-hellin-moreno-4467b6153)  
+- [LinkedIn](https://www.linkedin.com/in/juan-jose-diaz-hellin-moreno-4467b6153)  
 - [GitHub](https://github.com/juandhmdev)  
 
 ---
