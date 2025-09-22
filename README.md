@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Juanjo (@juandhmdev)
 
-![Banner](./banner2.png)
+![Banner](./banner.png)
 <!-- Custom banner with tech stack icons -->
 
 🚀 **Cloud & Full-Stack Developer in progress**  
